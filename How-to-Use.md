@@ -1,5 +1,5 @@
-# Welcome to the JSimple wiki! (very short)
-Here is how to use JSimple:
+# Welcome to the jsbot-api wiki! (very short)
+Here is how to use jsbot:
 
 Add this inside of the `<head>` tag:
 ```HTML
